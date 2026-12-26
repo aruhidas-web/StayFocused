@@ -1,0 +1,6 @@
+{
+  "name": "Readora",
+  "description": "A distraction-free Android PDF reader with a warm sepia canvas, dark reading mode, and a private local SQLite sidecar for highlights and pinned notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
