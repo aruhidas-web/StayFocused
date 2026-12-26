@@ -1,0 +1,4 @@
+com.example.test.app-updated_navigation_xml-0 D:\project\readora-fixed_latest\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.test.app-packageDebugAndroidTestResources-1 D:\project\readora-fixed_latest\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\merged.dir
+com.example.test.app-packageDebugAndroidTestResources-2 D:\project\readora-fixed_latest\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\stripped.dir
+com.example.test.app-debugAndroidTest-3 D:\project\readora-fixed_latest\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
